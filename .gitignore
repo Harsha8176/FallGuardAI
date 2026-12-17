@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+
+# Model weights
+*.pt
+*.onnx
+
+# Videos and generated outputs
+*.mp4
+*.avi
+*.mov
+runs/
+outputs/
+sessions/
+
+# Environment
+.env
+.env.local
+
+# Datasets
+datasets/
